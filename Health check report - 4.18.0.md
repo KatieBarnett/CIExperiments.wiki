@@ -12,6 +12,8 @@
 
 
 | File Type | Lines of code |
+
+| --- | --- |
 |Kotlin|24|
 |Java|48|
 |XML|0|
